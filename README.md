@@ -16,5 +16,7 @@ Suggestions, corrections and photos go through the **Edit** button on any panel.
 
 This is a published mirror. Panels are identified by opaque refs (`REF-001` … `REF-061`);
 the ref → person map is kept locally and is not part of this repository.
-On github.io the panel form opens the visitor's email app (`mailto:`) because the
-static site has no backend; the local Tailscale copy posts to `suggest_server.py`.
+On github.io the panel form posts to FormSubmit (free form→email relay, endpoint alias
+`aa9e39dc…`, which forwards to John's inbox); text notes go through its JSON endpoint and
+notes with photos go through a hidden multipart form to the same endpoint, then land on
+`thanks.html`. The local Tailscale copy still posts to `suggest_server.py`.

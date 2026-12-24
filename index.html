@@ -6786,7 +6786,7 @@
       fileList.appendChild(li);
     }
     if (files.length > 5) setStatus('Please attach no more than 5 files.', 'error');
-    else if (total > 25 * 1024 * 1024) setStatus('Attachments must be 25 MB or less in total.', 'error');
+    else if (total > 10 * 1024 * 1024) setStatus('Attachments must be 10 MB or less in total.', 'error');
     else if (statusEl.classList.contains('error')) setStatus('', '');
   });
 
@@ -6811,7 +6811,7 @@
     }
     if (files.length > 5) { setStatus('Please attach no more than 5 files.', 'error'); return; }
     const total = files.reduce((a, f) => a + f.size, 0);
-    if (total > 25 * 1024 * 1024) { setStatus('Attachments must be 25 MB or less in total.', 'error'); return; }
+    if (total > 10 * 1024 * 1024) { setStatus('Attachments must be 10 MB or less in total.', 'error'); return; }
 
     let message = '';
     if (bio) message += 'BIO:\n' + bio;
@@ -6827,19 +6827,102 @@
     fd.append('website', (form.elements.website && form.elements.website.value) || '');
     files.forEach(f => fd.append('files', f, f.name));
 
-    // Static copy (GitHub Pages) has no /api/suggest-edit — hand the note to the visitor's email app.
+    // Static copy (GitHub Pages) has no /api/suggest-edit — post to FormSubmit, which emails the note to John.
     const onTailnet = /(^localhost$|^127\.|\.ts\.net$)/.test(location.hostname);
     if (!onTailnet) {
+      const FS_ALIAS = 'aa9e39dc7b7702f039c6cff9f16cdf90';
       const subject = (consent === 'approved' ? 'PUBLISH APPROVAL — ' : 'Family archive note — ') + (current.pid || 'general');
-      const lines = [];
       const fromEmail = emailInput.value.trim();
-      if (senderName) lines.push('From: ' + senderName + (fromEmail ? ' <' + fromEmail + '>' : ''));
-      else if (fromEmail) lines.push('From: <' + fromEmail + '>');
-      lines.push('Panel: ' + (current.pid || '(not specified)'));
-      if (message) lines.push('', message);
-      if (files.length) lines.push('', 'Attachments (' + files.length + '): ' + files.map(f => f.name).join(', ') + ' — please attach them to this email.');
-      window.location.href = 'mailto:jmjheaton@gmail.com?subject=' + encodeURIComponent(subject) + '&body=' + encodeURIComponent(lines.join('\n'));
-      setStatus('Opening your email app — send the message to John, attaching any files there.', 'ok');
+      const okMsg = consent === 'approved'
+        ? 'Thank you — your approval to publish (panel ' + (current.pid || 'case') + ') has been sent to John.'
+        : 'Thank you — your note (panel ' + (current.pid || 'case') + ') has been sent to John.';
+      if (form.elements.website && form.elements.website.value) { setStatus(okMsg, 'ok'); return; }
+      const done = txt => {
+        form.reset();
+        fileList.hidden = true;
+        fileList.innerHTML = '';
+        setStatus(txt, 'ok');
+        if (consent === 'approved' && approveBtn) approveBtn.textContent = 'Approved ✓';
+        else sendBtn.textContent = 'Sent ✓';
+        setTimeout(closeSuggest, 2500);
+      };
+      const fail = () => {
+        sendBtn.disabled = false;
+        if (approveBtn) approveBtn.disabled = false;
+        sendBtn.textContent = 'Send to John';
+        setStatus('Could not send. Please try again in a moment.', 'error');
+      };
+      sendBtn.disabled = true;
+      if (approveBtn) approveBtn.disabled = true;
+      sendBtn.textContent = 'Sending…';
+      setStatus(consent === 'approved' ? 'Sending your approval to John…' : 'Sending your note to John…', '');
+      if (files.length) {
+        // Uploads need a real multipart POST — FormSubmit's JSON endpoint drops files.
+        let fr = document.getElementById('fsFrame');
+        if (!fr) {
+          fr = document.createElement('iframe');
+          fr.id = 'fsFrame'; fr.name = 'fsFrame'; fr.hidden = true;
+          fr.setAttribute('aria-hidden', 'true');
+          fr.style.cssText = 'display:none;width:0;height:0;border:0';
+          document.body.appendChild(fr);
+        }
+        const hf = document.createElement('form');
+        hf.method = 'POST';
+        hf.action = 'https://formsubmit.co/' + FS_ALIAS;
+        hf.enctype = 'multipart/form-data';
+        hf.target = 'fsFrame';
+        hf.style.display = 'none';
+        const add = (n, v) => { const i = document.createElement('input'); i.type = 'hidden'; i.name = n; i.value = v; hf.appendChild(i); };
+        add('name', senderName || 'Family archive visitor');
+        if (fromEmail) add('email', fromEmail);
+        add('_subject', subject);
+        add('_template', 'table');
+        add('_captcha', 'false');
+        add('_next', location.origin + location.pathname.replace(/[^/]*$/, '') + 'thanks.html');
+        add('panel_ref', current.pid || '');
+        add('consent', consent || 'suggest');
+        add('message', message);
+        add('files_attached', files.map(f => f.name).join(', '));
+        const fi = document.createElement('input');
+        fi.type = 'file'; fi.name = 'attachment'; fi.multiple = true; fi.style.display = 'none';
+        try {
+          const dt = new DataTransfer();
+          files.forEach(f => dt.items.add(f));
+          fi.files = dt.files;
+        } catch (e) {}
+        hf.appendChild(fi);
+        document.body.appendChild(hf);
+        fr.onload = () => {
+          let landed = null;
+          try { landed = fr.contentWindow.location.pathname; } catch (e) { landed = null; }
+          if (landed === 'blank') return;
+          if (landed && landed.indexOf('thanks.html') !== -1) { fr.onload = null; done(okMsg); }
+          else fail();
+        };
+        hf.submit();
+        setTimeout(() => hf.remove(), 800);
+        return;
+      }
+      try {
+        const res = await fetch('https://formsubmit.co/ajax/' + FS_ALIAS, {
+          method: 'POST',
+          headers: { 'Content-Type': 'application/json', 'Accept': 'application/json' },
+          body: JSON.stringify({
+            name: senderName || 'Family archive visitor',
+            email: fromEmail,
+            _subject: subject,
+            _template: 'table',
+            panel_ref: current.pid || '',
+            consent: consent || 'suggest',
+            message: message
+          })
+        });
+        let data = {};
+        try { data = await res.json(); } catch (e) {}
+        if (res.ok && String(data.success) === 'true') done(okMsg); else fail();
+      } catch (e) {
+        fail();
+      }
       return;
     }
 
