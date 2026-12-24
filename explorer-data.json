@@ -4,9 +4,9 @@
     "subtitle": "Direct Bloodline Archive · Four Lines to Queensland (1753–2000)",
     "center_person_id": "PER-0006",
     "center_spouse_id": "PER-0007",
-    "direct_bloodline_count": 43,
+    "direct_bloodline_count": 44,
     "place_count": 31,
-    "source_count": 139,
+    "source_count": 142,
     "event_count": 79
   },
   "ancestor_slots": {
@@ -17,6 +17,7 @@
     "4:1": "PER-0050",
     "3:1": "PER-0004",
     "2:1": "PER-0002",
+    "3:2": "PER-0086",
     "1:1": "PER-0008",
     "2:2": "PER-0009",
     "3:4": "PER-0011",
@@ -629,8 +630,8 @@
       "photo": null,
       "avatar": null,
       "summary": "Wife/partner of PER-0001; recorded with the surname Cassidy at the 1880 birth of Andrew and with Griffith at the 1883 birth of Kathleen and the 1884 birth/death of an infant Edward. Died 21 Jan 1886, registration 1886/C/2640. Her identity, surnames, birth and marriage are the subject of DSP-0001.",
-      "notes": "Legacy ID D03W. Birth date left unknown: the 'c. 1831 Limehouse' attribution in the family record and the '~1858?' in the research note conflict, and the census Ellen (b. ~1831) is more likely the mother of PER-0001 (see CLM-0014). 22 Dec 2026 (DEC-0001): infant son Thomas De Courcy (PER-0065), b. 9 Mar 1886 (1886/C/6035), d. 24 May 1886 (1886/C/31) — recorded in the couple's information only, not displayed as a lineage member. The birth postdates Ellen's registered death (21 Jan 1886) by about seven weeks; the birth index names only the father and the death index names the mother as Ellen Griffith (CLM-0249, Possible / UnderReview).",
-      "father_id": null,
+      "notes": "Legacy ID D03W. Birth date left unknown: the 'c. 1831 Limehouse' attribution in the family record and the '~1858?' in the research note conflict, and the census Ellen (b. ~1831) is more likely the mother of PER-0001 (see CLM-0014). 22 Dec 2026 (DEC-0001): infant son Thomas De Courcy (PER-0065), b. 9 Mar 1886 (1886/C/6035), d. 24 May 1886 (1886/C/31) — recorded in the couple's information only, not displayed as a lineage member. The birth postdates Ellen's registered death (21 Jan 1886) by about seven weeks; the birth index names only the father and the death index names the mother as Ellen Griffith (CLM-0249, Possible / UnderReview). 24 Dec 2026 (DEC-0032): Ellen Cassidy handoff — one online tree (Genealogie Online, Hooijmaaijers/van de Ven) names her father as Thomas Cassidy (PER-0086, Possible, no sources cited); birthplace Auckland, New Zealand (Probable); marriage 3 May 1870 Auckland (unproven); death place conflicting (Connemara Station near Longreach vs Winton); birth year still unresolved (1851 displayed; trees say 1852 or 1839). Sources SRC-0222..SRC-0229; see DSP-0016.",
+      "father_id": "PER-0086",
       "mother_id": null,
       "spouses": [
         {
@@ -729,7 +730,66 @@
             "SRC-0012",
             "SRC-0008",
             "SRC-0009",
-            "SRC-0014"
+            "SRC-0014",
+            "SRC-0222"
+          ]
+        },
+        {
+          "id": "CLM-0396",
+          "predicate": "father",
+          "value": "Thomas Cassidy",
+          "confidence": "Possible",
+          "status": "UnderReview",
+          "note": "Added 24 Dec 2026 from the Ellen Cassidy handoff (DEC-0032). One online tree names Thomas Cassidy as Ellen's father but cites no sources. Her 1886 Queensland death certificate and the 1870 Auckland marriage record have not been checked. Do not upgrade without ",
+          "sources": [
+            "SRC-0222"
+          ]
+        },
+        {
+          "id": "CLM-0397",
+          "predicate": "birth place",
+          "value": "Auckland, New Zealand",
+          "confidence": "Probable",
+          "status": "UnderReview",
+          "note": "Birthplace from the handoff table: Auckland, New Zealand, Probable (S1; S2 says New Zealand only). The birth year remains unresolved — displayed as 1851, trees say 1852 or 1839 (CLM-0014).",
+          "sources": [
+            "SRC-0222",
+            "SRC-0223"
+          ]
+        },
+        {
+          "id": "CLM-0398",
+          "predicate": "married to",
+          "value": "3 May 1870, Auckland, New Zealand — to (Richard) Edward de Courcey",
+          "confidence": "Possible",
+          "status": "UnderReview",
+          "note": "Marriage date and place from the handoff (unproven, S1 only). The existing CLM-0011 records the marriage period as c. 1873-1879 unrecorded — this earlier 1870 Auckland date is a competing lead, left UnderReview beside DSP-0001.",
+          "sources": [
+            "SRC-0222"
+          ]
+        },
+        {
+          "id": "CLM-0399",
+          "predicate": "death place",
+          "value": "Conflicting: Connemara Station, near Longreach, Queensland (S1) or Winton, Queensland (S2)",
+          "confidence": "Possible",
+          "status": "UnderReview",
+          "note": "Death place is conflicting in the handoff (S1 Connemara Station near Longreach; S2 Winton). The death date 21 Jan 1886 is registered (CLM-0010). See DSP-0016.",
+          "sources": [
+            "SRC-0222",
+            "SRC-0223"
+          ]
+        },
+        {
+          "id": "CLM-0400",
+          "predicate": "birth date",
+          "value": "Unresolved: 1851 displayed; trees say 1852 or 1839",
+          "confidence": "Possible",
+          "status": "UnderReview",
+          "note": "Birth year recorded as Unproven in the handoff: the site keeps 1851 as displayed; trees say 1852 or 1839. Related older claim CLM-0014 (Guess, Contested) stays as the broad unresolved birth date/place reading.",
+          "sources": [
+            "SRC-0222",
+            "SRC-0224"
           ]
         }
       ],
@@ -744,7 +804,10 @@
         "SRC-0007",
         "SRC-0014",
         "SRC-0008",
-        "SRC-0009"
+        "SRC-0009",
+        "SRC-0222",
+        "SRC-0223",
+        "SRC-0224"
       ],
       "artifact_ids": []
     },
@@ -7012,6 +7075,50 @@
         "ART-13",
         "ART-17"
       ]
+    },
+    "PER-0086": {
+      "id": "PER-0086",
+      "name": "Thomas Cassidy",
+      "short_name": "Thomas Cassidy",
+      "variants": [
+        "Thomas Cassidy"
+      ],
+      "birth": "",
+      "death": "",
+      "birth_year": null,
+      "death_year": null,
+      "lifespan": "Dates unrecorded",
+      "line": "cassidy",
+      "relation": "Possible father of Ellen Cassidy · George’s great-grandfather (Cassidy line)",
+      "is_descendant": false,
+      "photo": null,
+      "avatar": null,
+      "summary": "Possible father of Ellen Cassidy (PER-0002); named as her father in one online tree (Genealogie Online, Stamboom Hooijmaaijers/van de Ven, S1 = SRC-0222) that cites no sources. Said to have died in Ireland, date unknown (unsourced). Birthplace unknown. Not to be confused with Thomas Cassidy (1802 - c. 1857) of County Meath and Hokianga, New Zealand, who is excluded.",
+      "notes": "Created 24 Dec 2026 (DEC-0032) from the Ellen Cassidy handoff. Confidence Possible only: no record of Ellen's parentage has been seen. The 1886 Queensland death certificate of Ellen may name both parents (not yet obtained). Her mother is unknown and no card was created for her. Birthplace unknown, so no birth-country flag. The same-name Thomas Cassidy (1802 - c. 1857) of County Meath / Hokianga, NZ (WikiTree Cassidy-2066; Geni) is excluded: his listed children do not include an Ellen.",
+      "father_id": null,
+      "mother_id": null,
+      "spouses": [],
+      "children": [
+        "PER-0002"
+      ],
+      "events": [],
+      "claims": [
+        {
+          "id": "CLM-0401",
+          "predicate": "died at",
+          "value": "Ireland, date unknown (unsourced)",
+          "confidence": "Possible",
+          "status": "UnderReview",
+          "note": "Carried from the handoff table; unsourced compiled tree only.",
+          "sources": [
+            "SRC-0222"
+          ]
+        }
+      ],
+      "source_ids": [
+        "SRC-0222"
+      ],
+      "artifact_ids": []
     },
     "PER-0028": {
       "id": "PER-0028",
@@ -13499,6 +13606,36 @@
       "date": "2026-12-23",
       "excerpt": "",
       "url": "https://claude.ai/artifact/7n4kJqufBYcz5Aey4YWyfC#4bfc0311-2639"
+    },
+    "SRC-0222": {
+      "id": "SRC-0222",
+      "title": "Genealogie Online — Ellen Cassidy (I530) and Thomas Cassidy (I532) pages",
+      "type": "compiled family tree (online)",
+      "repo": "Genealogie Online",
+      "reg": "I530 / I532",
+      "date": "",
+      "excerpt": "Compiled tree pages for Ellen Cassidy (I530) and her named father Thomas Cassidy (I532). The tree gives Auckland, New Zealand as Ellen's birthplace, a marriage on 3 May 1870 at Auckland to (Richard) Edward de Courcey, death 21 Jan 1886 at Connemara Station near Longreach, and birth years given variously as 1852 or 1839",
+      "url": "https://www.genealogieonline.nl/fr/stamboom-hooijmaaijers-van-de-ven/I530.php"
+    },
+    "SRC-0223": {
+      "id": "SRC-0223",
+      "title": "WikiTree Cassidy genealogy listing — search extract for Cassidy",
+      "type": "wiki index (search extract only)",
+      "repo": "WikiTree",
+      "reg": "",
+      "date": "",
+      "excerpt": "WikiTree Cassidy name listing entered from a search extract; not opened in full. Search extract indicates New Zealand as the birth country for the Cassidy entry consulted.",
+      "url": "https://www.wikitree.com/genealogy/CASSIDY"
+    },
+    "SRC-0224": {
+      "id": "SRC-0224",
+      "title": "Ancestry genealogy record page: Andrew Edward De Courcey",
+      "type": "compiled genealogy records page (search extract only)",
+      "repo": "Ancestry.com",
+      "reg": "",
+      "date": "",
+      "excerpt": "Ancestry genealogy record page for Andrew Edward De Courcey, seen only as a search extract; the extract gives the 1880 birth year and a mother named Ellen Cassidy.",
+      "url": "https://www.ancestry.com/genealogy/records/andrew-edward-de-courcey-24-5jn49f"
     }
   }
 }

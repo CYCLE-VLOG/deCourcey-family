@@ -30,6 +30,7 @@ AU_PAT = re.compile(
 
 # Ordered: specific countries first; each entry (code, country label, regex)
 COUNTRIES = [
+    ("nz", "New Zealand", r"\b(New Zealand|Auckland|Hokianga|Waima|Christchurch|Dunedin)\b"),
     ("sct", "Scotland", r"\b(Scotland|Scots|Leith|Glasgow|Edinburgh|Aberdeen)\b"),
     ("wal", "Wales", r"\b(Wales|Welsh|Monmouthshire|Pontypool|Trevethin|Glamorgan|Cardiff|Swansea|Merthyr)\b"),
     ("ie", "Ireland", r"\b(Ireland|Irish|Kilkenny|Cork|Kerry|Dublin|Limerick|Tipperary|Waterford|Galway|Johnswell|Cashel)\b"),
@@ -51,6 +52,10 @@ MANUAL = {
     "PER-0027": ["us", "Born in the United States"],
     "PER-0030": ["us", "Born in the United States"],
 }
+
+# No flag: birth country unknown (a death place elsewhere must not be read as a birthplace).
+# PER-0086 Thomas Cassidy (DEC-0032) — birthplace unknown; summary names Ireland only as a death place.
+NO_FLAG = {"PER-0086"}
 
 # Phrases never wanted in a tooltip place label
 NOISE = re.compile(r"(\*+|\bprobable\b|\bpossible\b|\bconfirmed\b|per the|compiled tree|\[|S\d{3})", re.I)
@@ -166,6 +171,9 @@ def origin_for(pid):
 def main():
     out, skipped, aussie, unknown = {}, [], [], []
     for pid in sorted(PERSONS):
+        if pid in NO_FLAG:
+            unknown.append(pid)
+            continue
         code, label = origin_for(pid)
         if code == "au":
             aussie.append(pid)

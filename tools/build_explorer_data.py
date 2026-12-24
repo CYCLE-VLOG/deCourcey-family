@@ -45,6 +45,8 @@ DIRECT_BLOODLINE_IDS = {
     'PER-0006', 'PER-0007',
     # 1. de Courcey (George paternal)
     'PER-0005', 'PER-0001', 'PER-0002', 'PER-0003', 'PER-0004', 'PER-0047', 'PER-0050',
+    # Cassidy: possible father of Ellen Cassidy (PER-0002) — one compiled tree, Possible (DEC-0032, CLM-0396)
+    'PER-0086',
     # 2. Strasburg / Jackson / Lahy (George maternal)
     'PER-0008', 'PER-0009', 'PER-0010', 'PER-0011', 'PER-0012', 'PER-0013', 'PER-0014', 'PER-0043', 'PER-0044',
     # Lahy (parents of Mary Lahy PER-0043 — Fleming 2019/2023; DEC-0021/DEC-0022; fan gen 5)
@@ -62,6 +64,7 @@ PARENTS = {
     'PER-0006': ('PER-0005', 'PER-0008'),
     'PER-0007': ('PER-0015', 'PER-0016'),
     'PER-0005': ('PER-0001', 'PER-0002'),
+    'PER-0002': ('PER-0086', None),   # Thomas Cassidy — Possible father, CLM-0396 (DEC-0032)
     'PER-0001': ('PER-0003', 'PER-0004'),
     'PER-0003': ('PER-0047', 'PER-0050'),
     'PER-0008': ('PER-0009', 'PER-0010'),
@@ -160,6 +163,10 @@ for s_idx, r_pid, s_line in SECTOR_ROOTS:
 
 LINE_OF['PER-0023'] = 'scott'
 REL_LABEL['PER-0023'] = 'Alternate recorded father of Henry Scott (DSP-0004)'
+
+# Thomas Cassidy — possible father of Ellen Cassidy; shown as the separate Cassidy line (DEC-0032)
+LINE_OF['PER-0086'] = 'cassidy'
+REL_LABEL['PER-0086'] = 'Possible father of Ellen Cassidy · George’s great-grandfather (Cassidy line)'
 
 # Descendants tree for the toggleable Bottom 50% (bottom 180°) of the Fan Chart
 DESCENDANTS = [

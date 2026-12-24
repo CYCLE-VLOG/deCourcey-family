@@ -9,8 +9,8 @@
 <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600&family=Newsreader:ital,opsz,wght@0,6..72,300;0,6..72,400;0,6..72,500;1,6..72,400&display=swap" rel="stylesheet">
 <link rel="stylesheet" href="https://unpkg.com/leaflet@1.9.4/dist/leaflet.css" crossorigin="">
 <script src="https://unpkg.com/leaflet@1.9.4/dist/leaflet.js" crossorigin=""></script>
-<script src="explorer-data.js?v=11"></script>
-<script src="birth-origins.js?v=2"></script>
+<script src="explorer-data.js?v=12"></script>
+<script src="birth-origins.js?v=3"></script>
 <style>
 :root{
   --bg:#f7f5f0;
@@ -695,7 +695,8 @@ const LINE_COLORS = {
   alloway:    ['#bfd8e9', '#d6e7f3', '#eaf3f9', '#245778', '#f4f9fc'],
   scott:      ['#ecd9b3', '#f4e8cd', '#faf3e4', '#895c20', '#fdfaf3'],
   descendant: ['#dfd8e8', '#ece7f2', '#f5f2f8', '#524268', '#faf8fc'],
-  union:      ['#f6f1e7', '#faf7f1', '#fcfaf5', '#4a3f32', '#ffffff']
+  union:      ['#f6f1e7', '#faf7f1', '#fcfaf5', '#4a3f32', '#ffffff'],
+  cassidy:    ['#dcd0ea', '#e9e0f3', '#f4eef9', '#4f3b74', '#faf8fd']
 };
 
 const FLAG_SVG = {
@@ -704,7 +705,8 @@ const FLAG_SVG = {
     ie: '<svg viewBox="0 0 6 3" aria-hidden="true"><rect width="2" height="3" fill="#169B62"/><rect x="2" width="2" height="3" fill="#FFF"/><rect x="4" width="2" height="3" fill="#FF883E"/></svg>',
     sct: '<svg viewBox="0 0 5 3" aria-hidden="true"><rect width="5" height="3" fill="#005EB8"/><path d="M0,0 L5,3 M5,0 L0,3" stroke="#FFF" stroke-width="0.65"/></svg>',
     wal: '<svg viewBox="0 0 6 4" aria-hidden="true"><rect width="6" height="2" fill="#FFFFFF"/><rect y="2" width="6" height="2" fill="#00A651"/><path d="M1.7,2.95 L2.2,2.3 L2.7,2.65 L3.3,2.05 L4.0,2.35 L4.35,2.95 L3.5,3.25 L2.6,3.05 Z" fill="#C8102E"/></svg>',
-    us: '<svg viewBox="0 0 19 10" aria-hidden="true"><rect width="19" height="10" fill="#B22234"/><path d="M0,1.54h19M0,3.08h19M0,4.62h19M0,6.15h19M0,7.69h19M0,9.23h19" stroke="#FFF" stroke-width="0.77"/><rect width="7.6" height="5.38" fill="#3C3B6E"/><g fill="#FFF"><circle cx="1.5" cy="1.2" r="0.42"/><circle cx="3.8" cy="1.2" r="0.42"/><circle cx="6.1" cy="1.2" r="0.42"/><circle cx="2.65" cy="2.6" r="0.42"/><circle cx="4.95" cy="2.6" r="0.42"/><circle cx="1.5" cy="4.0" r="0.42"/><circle cx="3.8" cy="4.0" r="0.42"/><circle cx="6.1" cy="4.0" r="0.42"/></g></svg>'
+    us: '<svg viewBox="0 0 19 10" aria-hidden="true"><rect width="19" height="10" fill="#B22234"/><path d="M0,1.54h19M0,3.08h19M0,4.62h19M0,6.15h19M0,7.69h19M0,9.23h19" stroke="#FFF" stroke-width="0.77"/><rect width="7.6" height="5.38" fill="#3C3B6E"/><g fill="#FFF"><circle cx="1.5" cy="1.2" r="0.42"/><circle cx="3.8" cy="1.2" r="0.42"/><circle cx="6.1" cy="1.2" r="0.42"/><circle cx="2.65" cy="2.6" r="0.42"/><circle cx="4.95" cy="2.6" r="0.42"/><circle cx="1.5" cy="4.0" r="0.42"/><circle cx="3.8" cy="4.0" r="0.42"/><circle cx="6.1" cy="4.0" r="0.42"/></g></svg>',
+  nz: '<svg viewBox="0 0 6 3" aria-hidden="true"><rect width="6" height="3" fill="#00247D"/><g><rect width="2.7" height="1.5" fill="#00247D"/><path d="M0,0 L2.7,1.5 M2.7,0 L0,1.5" stroke="#FFF" stroke-width=".45"/><path d="M1.35,0 V1.5 M0,.75 H2.7" stroke="#FFF" stroke-width=".7"/><path d="M1.35,0 V1.5 M0,.75 H2.7" stroke="#C8102E" stroke-width=".42"/></g><g fill="#C8102E"><circle cx="4.35" cy="0.85" r="0.27"/><circle cx="4.65" cy="1.45" r="0.27"/><circle cx="4.15" cy="1.95" r="0.27"/><circle cx="4.45" cy="1.5" r="0.22"/></g></svg>'
 };
 
 
@@ -768,7 +770,7 @@ async function init(){
   if(window.EXPLORER_DATA){
     DATA = window.EXPLORER_DATA;
   } else {
-    const res = await fetch('explorer-data.json?v=11');
+    const res = await fetch('explorer-data.json?v=12');
     DATA = await res.json();
   }
   document.getElementById('tl-mode-all').textContent = `All ${DATA.timeline.length} Events`;
