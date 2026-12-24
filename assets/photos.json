@@ -1,0 +1,401 @@
+{
+  "version": "1.0",
+  "description": "Profile photo registry for The Family Lineage landing page",
+  "usage": "Add a .jpg to assets/photos/ named by PER-ID (e.g. PER-0006.jpg). Update photo_source and photo_caption when set.",
+  "persons": {
+    "PER-0001": {
+      "id": "PER-0001",
+      "primary_name": "(Richard) Edward de Courcey",
+      "name_variants": [
+        "Edward de Courcey",
+        "Edward De Courcy",
+        "Edward Decoursey",
+        "Edward De Coursy",
+        "Richard Edward de Courcey"
+      ],
+      "birth": "c. 1850",
+      "death": "1900-10-01",
+      "photo": "assets/photos/PER-0001.jpg",
+      "photo_source": "",
+      "photo_caption": ""
+    },
+    "PER-0002": {
+      "id": "PER-0002",
+      "primary_name": "Ellen de Courcey",
+      "name_variants": [
+        "Ellen Cassidy",
+        "Ellen Griffith",
+        "Ellen De Courcy",
+        "Ellen Decoursey"
+      ],
+      "birth": null,
+      "death": "1886-01-21",
+      "photo": "assets/photos/PER-0002.jpg",
+      "photo_source": "",
+      "photo_caption": ""
+    },
+    "PER-0003": {
+      "id": "PER-0003",
+      "primary_name": "Edward D. de Courcey",
+      "name_variants": [
+        "Edward D Decoursey",
+        "Edward Decoursey"
+      ],
+      "birth": "c. 1827",
+      "death": "before 1871",
+      "photo": "assets/photos/PER-0003.jpg",
+      "photo_source": "",
+      "photo_caption": ""
+    },
+    "PER-0004": {
+      "id": "PER-0004",
+      "primary_name": "Ellen Ragan (unproven)",
+      "name_variants": [
+        "Ellen",
+        "Ellen Ragan",
+        "Ellen Decoursey (1861/1871 census)",
+        "Ellen de Courcey (married name)"
+      ],
+      "birth": "c. 1831",
+      "death": "after 1871",
+      "photo": "assets/photos/PER-0004.jpg",
+      "photo_source": "",
+      "photo_caption": ""
+    },
+    "PER-0005": {
+      "id": "PER-0005",
+      "primary_name": "Andrew Edward de Courcey",
+      "name_variants": [
+        "Andrew Courcy",
+        "Andrew de Courcey"
+      ],
+      "birth": "1880-02-04",
+      "death": "1931-05-03",
+      "photo": "assets/photos/PER-0005.jpg",
+      "photo_source": "",
+      "photo_caption": ""
+    },
+    "PER-0006": {
+      "id": "PER-0006",
+      "primary_name": "George Phillip de Courcey",
+      "name_variants": [
+        "George Philip Courcey",
+        "George Philip de Courcey",
+        "GEORGE PHILLIP DE COURCEY"
+      ],
+      "birth": "1912-05-04",
+      "death": "1998-10-17",
+      "photo": "assets/photos/PER-0006.jpg",
+      "photo_source": "family-upload",
+      "photo_caption": "George Phillip de Courcey, WWII service portrait"
+    },
+    "PER-0007": {
+      "id": "PER-0007",
+      "primary_name": "Annie (Anne) Alloway",
+      "name_variants": [
+        "Anne Alloway",
+        "Annie Alloway",
+        "Anne (Anne) Alloway"
+      ],
+      "birth": "1916-01-09",
+      "death": "2000-05-07",
+      "photo": "assets/photos/PER-0007.jpg",
+      "photo_source": "",
+      "photo_caption": ""
+    },
+    "PER-0008": {
+      "id": "PER-0008",
+      "primary_name": "Mabel (Maud) Strasburg",
+      "name_variants": [
+        "Mabel Strasburg",
+        "Mable Strasburg",
+        "Mabel DeCourcey",
+        "Mabel Hayes"
+      ],
+      "birth": "1878-02-05",
+      "death": "1950-07-06",
+      "photo": "assets/photos/PER-0008.jpg",
+      "photo_source": "",
+      "photo_caption": ""
+    },
+    "PER-0009": {
+      "id": "PER-0009",
+      "primary_name": "Christian Frederick William (Wilhelm) Strasburg",
+      "name_variants": [
+        "William Strasbourg",
+        "Christian Strasbourg",
+        "Christian Frederick Wilhelm Strasburg"
+      ],
+      "birth": "1847",
+      "death": "1878-08-01",
+      "photo": "assets/photos/PER-0009.jpg",
+      "photo_source": "",
+      "photo_caption": ""
+    },
+    "PER-0010": {
+      "id": "PER-0010",
+      "primary_name": "Mary Anne (Jackson; later Hayes)",
+      "name_variants": [
+        "Mary Ann Jackson",
+        "Mary Ann Hayes",
+        "Maryanne Jackson"
+      ],
+      "birth": "1856-03-23",
+      "death": "1944-02-04",
+      "photo": "assets/photos/PER-0010.jpg",
+      "photo_source": "",
+      "photo_caption": ""
+    },
+    "PER-0011": {
+      "id": "PER-0011",
+      "primary_name": "Christian Strasbourg (Strasburg)",
+      "name_variants": [
+        "Christian Strasbourg"
+      ],
+      "birth": null,
+      "death": null,
+      "photo": "assets/photos/PER-0011.jpg",
+      "photo_source": "",
+      "photo_caption": ""
+    },
+    "PER-0012": {
+      "id": "PER-0012",
+      "primary_name": "Dorothea Netz",
+      "name_variants": [
+        "Dorothea Netz"
+      ],
+      "birth": null,
+      "death": null,
+      "photo": "assets/photos/PER-0012.jpg",
+      "photo_source": "",
+      "photo_caption": ""
+    },
+    "PER-0013": {
+      "id": "PER-0013",
+      "primary_name": "John Jackson",
+      "name_variants": [
+        "John Jackson"
+      ],
+      "birth": "1815",
+      "death": "1868-04-08",
+      "photo": "assets/photos/PER-0013.jpg",
+      "photo_source": "",
+      "photo_caption": ""
+    },
+    "PER-0014": {
+      "id": "PER-0014",
+      "primary_name": "Ellen Bowen",
+      "name_variants": [
+        "Ellen Bowen",
+        "Ellen Elizabeth Bowen"
+      ],
+      "birth": "1823",
+      "death": "1881-10-14",
+      "photo": "assets/photos/PER-0014.jpg",
+      "photo_source": "",
+      "photo_caption": ""
+    },
+    "PER-0015": {
+      "id": "PER-0015",
+      "primary_name": "Silas (Charles) Alloway",
+      "name_variants": [
+        "Silas Alloway",
+        "Silas Charles Alloway",
+        "S. A. Alloway"
+      ],
+      "birth": "1868-11-12",
+      "death": "1940-04-04",
+      "photo": "assets/photos/PER-0015.jpg",
+      "photo_source": "",
+      "photo_caption": ""
+    },
+    "PER-0016": {
+      "id": "PER-0016",
+      "primary_name": "Emma Jane (Scott) Alloway",
+      "name_variants": [
+        "Emma Jane Scott",
+        "Emma Alloway",
+        "Emma J. Alloway"
+      ],
+      "birth": "1879-01-22",
+      "death": "1935-11-20",
+      "photo": "assets/photos/PER-0016.jpg",
+      "photo_source": "",
+      "photo_caption": ""
+    },
+    "PER-0017": {
+      "id": "PER-0017",
+      "primary_name": "Reuben (Henry) Alloway",
+      "name_variants": [
+        "Reuben Henry Alloway",
+        "Reuben Alloway"
+      ],
+      "birth": "1845-07-13",
+      "death": "1927-03-11",
+      "photo": "assets/photos/PER-0017.jpg",
+      "photo_source": "",
+      "photo_caption": ""
+    },
+    "PER-0018": {
+      "id": "PER-0018",
+      "primary_name": "Alice Mary Ann (Newnham) Alloway",
+      "name_variants": [
+        "Alice Mary Ann Newnham",
+        "Alice Alloway"
+      ],
+      "birth": "1844-10-06",
+      "death": "1920-12-06",
+      "photo": "assets/photos/PER-0018.jpg",
+      "photo_source": "",
+      "photo_caption": ""
+    },
+    "PER-0019": {
+      "id": "PER-0019",
+      "primary_name": "Henry Scott",
+      "name_variants": [
+        "Henry Scott"
+      ],
+      "birth": "1843-07-29",
+      "death": "1889-02-04",
+      "photo": "assets/photos/PER-0019.jpg",
+      "photo_source": "",
+      "photo_caption": ""
+    },
+    "PER-0020": {
+      "id": "PER-0020",
+      "primary_name": "Fanny (Beadle; chart 'Beade') Scott, later Alloway",
+      "name_variants": [
+        "Fanny Beadle",
+        "Fanny Scott",
+        "Fanny Alloway",
+        "Fanny Beade"
+      ],
+      "birth": "1846-08-10",
+      "death": "1932-01-08",
+      "photo": "assets/photos/PER-0020.jpg",
+      "photo_source": "",
+      "photo_caption": ""
+    },
+    "PER-0021": {
+      "id": "PER-0021",
+      "primary_name": "Alfred Newnham",
+      "name_variants": [
+        "Alfred Newnham"
+      ],
+      "birth": null,
+      "death": null,
+      "photo": "assets/photos/PER-0021.jpg",
+      "photo_source": "",
+      "photo_caption": ""
+    },
+    "PER-0022": {
+      "id": "PER-0022",
+      "primary_name": "Mary Done",
+      "name_variants": [
+        "Mary Done"
+      ],
+      "birth": null,
+      "death": null,
+      "photo": "assets/photos/PER-0022.jpg",
+      "photo_source": "",
+      "photo_caption": ""
+    },
+    "PER-0023": {
+      "id": "PER-0023",
+      "primary_name": "Henry Scott (Sr.)",
+      "name_variants": [
+        "Henry Scott"
+      ],
+      "birth": null,
+      "death": null,
+      "photo": "assets/photos/PER-0023.jpg",
+      "photo_source": "",
+      "photo_caption": ""
+    },
+    "PER-0024": {
+      "id": "PER-0024",
+      "primary_name": "Thomas Beadle",
+      "name_variants": [
+        "Thomas Beadle"
+      ],
+      "birth": null,
+      "death": null,
+      "photo": "assets/photos/PER-0024.jpg",
+      "photo_source": "",
+      "photo_caption": ""
+    },
+    "PER-0025": {
+      "id": "PER-0025",
+      "primary_name": "Hannah Hall",
+      "name_variants": [
+        "Hannah Hall"
+      ],
+      "birth": null,
+      "death": null,
+      "photo": "assets/photos/PER-0025.jpg",
+      "photo_source": "",
+      "photo_caption": ""
+    },
+    "PER-0026": {
+      "id": "PER-0026",
+      "primary_name": "Anne Louise DeCourcey",
+      "name_variants": [
+        "Anne Louise Heaton",
+        "Louise Anne Decoursey"
+      ],
+      "birth": "1938-02-19",
+      "death": "2026-05-30",
+      "photo": "assets/photos/PER-0026.jpg",
+      "photo_source": "family-upload",
+      "photo_caption": "Anne Louise DeCourcey — studio portrait"
+    },
+    "PER-0027": {
+      "id": "PER-0027",
+      "primary_name": "Dean Reed Heaton",
+      "name_variants": [
+        "Dean Heaton"
+      ],
+      "birth": "1936-06-21",
+      "death": "2019-03-26",
+      "photo": "assets/photos/PER-0027.jpg",
+      "photo_source": "",
+      "photo_caption": ""
+    },
+    "PER-0028": {
+      "id": "PER-0028",
+      "primary_name": "Delores Glory de Courcey",
+      "name_variants": [
+        "Delores Glory Mason"
+      ],
+      "birth": "1936-10-27",
+      "death": "2025-08-17",
+      "photo": "assets/photos/PER-0028.jpg",
+      "photo_source": "",
+      "photo_caption": ""
+    },
+    "PER-0029": {
+      "id": "PER-0029",
+      "primary_name": "Leo James Mason",
+      "name_variants": [
+        "Leo Mason"
+      ],
+      "birth": "1935-07-03",
+      "death": "2020-02-04",
+      "photo": "assets/photos/PER-0029.jpg",
+      "photo_source": "",
+      "photo_caption": ""
+    },
+    "PER-0030": {
+      "id": "PER-0030",
+      "primary_name": "Michael Lindsay Heaton",
+      "name_variants": [
+        "Michael Heaton"
+      ],
+      "birth": "1961-12-12",
+      "death": "2021-05-19",
+      "photo": "assets/photos/PER-0030.jpg",
+      "photo_source": "",
+      "photo_caption": ""
+    }
+  }
+}

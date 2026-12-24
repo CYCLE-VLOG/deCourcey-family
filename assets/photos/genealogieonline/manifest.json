@@ -1,0 +1,134 @@
+{
+ "collection": "GenealogyOnline \u2014 Family tree Hooijmaaijers/van de Ven (Robyn Gough)",
+ "site": "https://www.genealogieonline.nl/en/stamboom-hooijmaaijers-van-de-ven/",
+ "retrieved": "2026-12-20",
+ "note": "Site serves only thumbnail-size JPEGs (~100px tall) for person photos; no larger originals found (Pictures tabs empty, image library has no per-person full sizes). Source URLs kept for re-verification.",
+ "photos": [
+  {
+   "file": "annie-alloway.jpg",
+   "person": "Annie Alloway (1916\u20132000)",
+   "person_id": "I551",
+   "source_page": "https://www.genealogieonline.nl/en/stamboom-hooijmaaijers-van-de-ven/I551.php",
+   "site_image_url": "https://www.genealogieonline.nl/assets/img/user/7039/thumbs/e_x_t_8ce58239559b3fdeb4f9a27c5bd90a17.jpg",
+   "bytes": 4075,
+   "sha1": "14401c514bcc618c5a8215245a1d8fbb40d36271"
+  },
+  {
+   "file": "george-phillip-de-courcey.jpg",
+   "person": "George Phillip de Courcey (1912\u20131998)",
+   "person_id": "I223",
+   "source_page": "https://www.genealogieonline.nl/en/stamboom-hooijmaaijers-van-de-ven/I223.php",
+   "site_image_url": "https://www.genealogieonline.nl/assets/img/user/7039/thumbs/e_x_t_2f7f57c0fd458421bdf02994ce51c1a7.jpg",
+   "bytes": 6332,
+   "sha1": "8ac3a4b3ed53b9b61bcea5f7de01d2de649fa54d"
+  },
+  {
+   "file": "reuben-henry-alloway.jpg",
+   "person": "Reuben Henry Alloway (1845\u20131927)",
+   "person_id": "I740",
+   "source_page": "https://www.genealogieonline.nl/en/stamboom-hooijmaaijers-van-de-ven/I740.php",
+   "site_image_url": "https://www.genealogieonline.nl/assets/img/user/7039/thumbs/e_x_t_3ee5fa4dc57b971bc73112d43170402d.jpg",
+   "bytes": 2792,
+   "sha1": "306dcc4d537eb9e9bf65d21f556d1c242ac00ac0"
+  },
+  {
+   "file": "alice-mary-ann-newnham.jpg",
+   "person": "Alice Mary Ann Newnham (1884\u20131920)",
+   "person_id": "I741",
+   "source_page": "https://www.genealogieonline.nl/en/stamboom-hooijmaaijers-van-de-ven/I741.php",
+   "site_image_url": "https://www.genealogieonline.nl/assets/img/user/7039/thumbs/e_x_t_92c6dfaf0e7d93a4b5eaa67b3b57acc9.jpg",
+   "bytes": 4488,
+   "sha1": "9ac63d9e0eb903c3a67d1a48a592cff3fcebe081"
+  },
+  {
+   "file": "mabel-strasburg.jpg",
+   "person": "Mabel Strasburg (1878\u20131950)",
+   "person_id": "I217",
+   "source_page": "https://www.genealogieonline.nl/en/stamboom-hooijmaaijers-van-de-ven/I217.php",
+   "site_image_url": "https://www.genealogieonline.nl/assets/img/user/7039/thumbs/e_x_t_9c4b16f8ed2ca29af1a89077b873262e.jpg",
+   "bytes": 5163,
+   "sha1": "a104acf9f90f9c1f4de7b15bf3f620f2a0fc6610"
+  },
+  {
+   "file": "john-jackson.jpg",
+   "person": "John Jackson (1815\u20131868)",
+   "person_id": "I527",
+   "source_page": "https://www.genealogieonline.nl/en/stamboom-hooijmaaijers-van-de-ven/I527.php",
+   "site_image_url": "https://www.genealogieonline.nl/assets/img/user/7039/thumbs/e_x_t_4f6fa5f7e94f85927b71b9d47994fbb7.jpg",
+   "bytes": 4825,
+   "sha1": "c4027b30e4ee401b9920e30c9d8d00854487b2b1"
+  },
+  {
+   "file": "willem-van-weert.jpg",
+   "person": "Willem van Weert (1848\u2013?)",
+   "person_id": "I750",
+   "source_page": "https://www.genealogieonline.nl/en/stamboom-hooijmaaijers-van-de-ven/I750.php",
+   "site_image_url": "https://www.genealogieonline.nl/assets/img/user/7039/thumbs/e_x_t_771d06be459db76b0395f8fff88b2baa.jpg",
+   "bytes": 3533,
+   "sha1": "68e34c001085a6000d69a4a03271e9ac09e1c06b"
+  },
+  {
+   "file": "theodorus-van-weert.jpg",
+   "person": "Theodorus van Weert",
+   "person_id": "I750",
+   "source_page": "https://www.genealogieonline.nl/en/stamboom-hooijmaaijers-van-de-ven/I750.php",
+   "site_image_url": "https://www.genealogieonline.nl/assets/img/user/7039/thumbs/e_x_t_a6610bea15206f6236297eaebabf11d1.jpg",
+   "bytes": 3125,
+   "sha1": "697c44432dc180633f2ddc16829452bcc2e1bda2"
+  },
+  {
+   "file": "cornelia-van-der-geld.jpg",
+   "person": "Cornelia van der Geld",
+   "person_id": "I752",
+   "source_page": "https://www.genealogieonline.nl/en/stamboom-hooijmaaijers-van-de-ven/I752.php",
+   "site_image_url": "https://www.genealogieonline.nl/assets/img/user/7039/thumbs/e_x_t_3370c99e02d5f028914255ee3e945fcb.jpg",
+   "bytes": 3371,
+   "sha1": "1a3e636bee45e019448003bdcf08fd41da9f55a9"
+  },
+  {
+   "file": "gerrit-van-de-ven.jpg",
+   "person": "Gerardus Hubertus (Gerrit) van de Ven (1879\u20131963)",
+   "person_id": "I214",
+   "source_page": "https://www.genealogieonline.nl/en/stamboom-hooijmaaijers-van-de-ven/I214.php",
+   "site_image_url": "https://www.genealogieonline.nl/assets/img/user/7039/thumbs/e_x_t_20696b02c469c62e41ebd3ac01f19bca.jpg",
+   "bytes": 3149,
+   "sha1": "b9e216be5d93f16cc32c40f70d652b60e01ee811"
+  },
+  {
+   "file": "johanna-maria-van-dongen.jpg",
+   "person": "Johanna Maria (Jo) van Dongen (1883\u20131958)",
+   "person_id": "I215",
+   "source_page": "https://www.genealogieonline.nl/en/stamboom-hooijmaaijers-van-de-ven/I215.php",
+   "site_image_url": "https://www.genealogieonline.nl/assets/img/user/7039/thumbs/e_x_t_a38e45e9dac5041682c7aa75267f407e.jpg",
+   "bytes": 3032,
+   "sha1": "701f6b9981f64daef158100d1b7e43e44ad8005a"
+  },
+  {
+   "file": "cornelius-van-de-ven.jpg",
+   "person": "Cornelius Bartholomeus Adrianus van de Ven",
+   "person_id": "I214",
+   "source_page": "https://www.genealogieonline.nl/en/stamboom-hooijmaaijers-van-de-ven/I214.php",
+   "site_image_url": "https://www.genealogieonline.nl/assets/img/user/7039/thumbs/e_x_t_a43a32e25b98824839ae4f6f1709b560.jpg",
+   "bytes": 2626,
+   "sha1": "838d7bbc4f30a6eb53ffc61243ba7c394816f276"
+  },
+  {
+   "file": "adrianus-johannes-van-de-ven.jpg",
+   "person": "Adrianus Johannes van de Ven (1911\u2013)",
+   "person_id": "I230",
+   "source_page": "https://www.genealogieonline.nl/en/stamboom-hooijmaaijers-van-de-ven/I230.php",
+   "site_image_url": "https://www.genealogieonline.nl/assets/img/user/7039/thumbs/e_x_t_81cd1649b6d447e39f18b5a616a19af0.jpg",
+   "bytes": 2659,
+   "sha1": "ea32de0be199b42a36562a19243deda66d34f2b0"
+  },
+  {
+   "file": "johannes-adrianus-van-de-ven.jpg",
+   "person": "Johannes Adrianus van de Ven (1909\u2013)",
+   "person_id": "I229",
+   "source_page": "https://www.genealogieonline.nl/en/stamboom-hooijmaaijers-van-de-ven/I229.php",
+   "site_image_url": "https://www.genealogieonline.nl/assets/img/user/7039/thumbs/e_x_t_d41fba7ba36662c3e52b280d926e0beb.jpg",
+   "bytes": 2640,
+   "sha1": "0e9c976c700bef7e6d841c4ecbf0708996ab7335"
+  }
+ ]
+}
