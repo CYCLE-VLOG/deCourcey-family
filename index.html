@@ -2336,6 +2336,13 @@
   .ppb-primary { background: var(--ink); border-color: var(--ink); color: #fff; }
   .ppb-primary:hover { background: var(--ink); opacity: 0.88; }
   @media print { .print-preview-bar { display: none !important; } }
+  /* visit counter — deliberately faint, one small line under the footer */
+  .site-visits {
+    max-width: 1360px; margin: -12px auto 0; padding: 0 24px 18px;
+    text-align: center; font-size: 0.62rem; letter-spacing: 0.11em; text-transform: uppercase;
+    color: var(--ink-muted); opacity: 0.5;
+  }
+  @media print { .site-visits { display: none !important; } }
 </style>
 </head>
 <body>
@@ -4363,6 +4370,24 @@
   <span style="display:inline-flex;gap:6px;"><button type="button" class="ctrl-btn" id="btn-expand-all" style="height:24px;font-size:0.7rem;">+ Expand All</button><button type="button" class="ctrl-btn" id="btn-collapse-all" style="height:24px;font-size:0.7rem;">&minus; Collapse All</button></span>
   <span>Click any portrait or card to open its archival dossier</span>
 </footer>
+
+<div class="site-visits" id="siteVisits" hidden></div>
+<script>
+(function(){
+  var el = document.getElementById('siteVisits');
+  if(!el || !window.fetch) return;
+  fetch('https://abacus.jasoncameron.dev/hit/decourcey-family-archive/visits', {cache: 'no-store', referrerPolicy: 'no-referrer'})
+    .then(function(r){ return r.json(); })
+    .then(function(d){
+      var n = d && d.value;
+      if(typeof n === 'number'){
+        el.textContent = n.toLocaleString('en-US') + (n === 1 ? ' visit' : ' visits');
+        el.hidden = false;
+      }
+    })
+    .catch(function(){});
+})();
+</script>
 
 <div class="modal-backdrop" id="dossierModal" role="dialog" aria-modal="true" aria-labelledby="modalTitle">
   <div class="modal-card">
