@@ -1,0 +1,69 @@
+{
+  "_policy": {
+    "default_living": "first_name_photo",
+    "levels": {
+      "first_name_photo": "Default for all living people: first name, approved profile photo (or silhouette), and tree position only. Zero surnames, middle/maiden names, dates, ages, places, marriage dates, notes, events, sources, or variants.",
+      "locked": "Initial only + silhouette (used for minors / under 18 pending approval).",
+      "name_only": "First name only + silhouette, all details stripped.",
+      "public": "Explicitly approved by administrator for public display."
+    }
+  },
+  "unlocks": {
+    "REF-022": {
+      "level": "locked",
+      "reason": "Under 18 or age unconfirmed \u2014 initial and silhouette pending approval"
+    },
+    "REF-034": {
+      "level": "locked",
+      "reason": "Under 18 or age unconfirmed \u2014 initial and silhouette pending approval"
+    },
+    "REF-035": {
+      "level": "locked",
+      "reason": "Under 18 or age unconfirmed \u2014 initial and silhouette pending approval"
+    },
+    "REF-038": {
+      "level": "locked",
+      "reason": "Under 18 or age unconfirmed \u2014 initial and silhouette pending approval"
+    },
+    "REF-039": {
+      "level": "locked",
+      "reason": "Under 18 or age unconfirmed \u2014 initial and silhouette pending approval"
+    },
+    "REF-043": {
+      "level": "locked",
+      "reason": "Under 18 or age unconfirmed \u2014 initial and silhouette pending approval"
+    },
+    "REF-046": {
+      "level": "locked",
+      "reason": "Under 18 or age unconfirmed \u2014 initial and silhouette pending approval"
+    },
+    "REF-047": {
+      "level": "locked",
+      "reason": "Under 18 or age unconfirmed \u2014 initial and silhouette pending approval"
+    },
+    "REF-050": {
+      "level": "locked",
+      "reason": "Under 18 or age unconfirmed \u2014 initial and silhouette pending approval"
+    },
+    "REF-051": {
+      "level": "locked",
+      "reason": "Under 18 or age unconfirmed \u2014 initial and silhouette pending approval"
+    },
+    "REF-056": {
+      "level": "locked",
+      "reason": "Under 18 or age unconfirmed \u2014 initial and silhouette pending approval"
+    },
+    "REF-057": {
+      "level": "locked",
+      "reason": "Under 18 or age unconfirmed \u2014 initial and silhouette pending approval"
+    },
+    "REF-060": {
+      "level": "locked",
+      "reason": "Under 18 or age unconfirmed \u2014 initial and silhouette pending approval"
+    },
+    "REF-061": {
+      "level": "locked",
+      "reason": "Under 18 or age unconfirmed \u2014 initial and silhouette pending approval"
+    }
+  }
+}
