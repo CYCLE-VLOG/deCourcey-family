@@ -503,7 +503,7 @@
   .drawer-actions { display: flex; align-items: center; gap: 6px; }
 
   /* ANCESTOR PEDIGREE — the scoped ancestor line, drawn as a real chain */
-  .anc-pedigree { position: relative; z-index: 2; display: flex; flex-direction: column; gap: 18px; }
+  .anc-pedigree { position: relative; z-index: 2; display: flex; flex-direction: column; gap: 18px; overflow-x: clip; }
   .anc-block + .anc-block { border-top: 1px dashed var(--border); padding-top: 16px; }
   .anc-block-head { margin: 0 0 10px; font-size: 0.68rem; font-weight: 600; letter-spacing: 0.09em; text-transform: uppercase; color: var(--ink-muted); }
   .anc-block-head span { color: var(--ink-soft); text-transform: none; letter-spacing: 0.01em; font-weight: 400; }
@@ -4891,18 +4891,24 @@
         ? {color: col, width: 1.8, dash: '4 4', target: cardEl}
         : {color: col, width: 1.8, target: cardEl};
       const targetEl = node.querySelector(':scope > .anc-target');
-      const cardRect = cardEl ? rect(cardEl) : rect(targetEl);
-      const childT = isRoot ? (rootsScope ? dr.height : cardRect.t) : cardRect.t;
-      const childCx = cardRect.cx;
+      // In scoped mode the .anc-target label is display:none, so its rect is all
+      // zeros; read it only when it is actually laid out, otherwise derive the
+      // drop point from the parents themselves (and #conn-par continues the line
+      // from the drawer bottom down to the real couple card via ancRootAnchors).
+      const targetVisible = targetEl && targetEl.getClientRects().length > 0;
+      const cardRect = cardEl ? rect(cardEl) : (targetVisible ? rect(targetEl) : null);
+      const pinX = pcs.length === 1 ? pcs[0].cx : (pcs[0].cx + pcs[pcs.length - 1].cx) / 2;
+      const rootDrop = isRoot && rootsScope;
+      const childT = rootDrop ? dr.height : (cardRect ? cardRect.t : dr.height);
+      const childCx = rootDrop ? pinX : (cardRect ? cardRect.cx : pinX);
       if (pcs.length === 1) {
         const p = pcs[0];
         link(cubicPath(p.cx, p.b, childCx, childT), style);
-        if (isRoot && rootsScope) ancRootAnchors.push({ pid: node.dataset.anc, x: p.cx });
+        if (rootDrop) ancRootAnchors.push({ pid: node.dataset.anc, x: p.cx });
       } else {
         // One cubic per parent into the child's crown, coloured as a pair.
         pcs.forEach(pp => link(cubicPath(pp.cx, pp.b, childCx, childT), style));
-        const midX = (pcs[0].cx + pcs[pcs.length - 1].cx) / 2;
-        if (isRoot && rootsScope) ancRootAnchors.push({ pid: node.dataset.anc, x: midX });
+        if (rootDrop) ancRootAnchors.push({ pid: node.dataset.anc, x: pinX });
       }
     });
     svg.innerHTML = links.map(l =>
