@@ -3,6 +3,10 @@
     "eng",
     "Born in England — Limehouse, Middlesex"
   ],
+  "PER-0002": [
+    "nz",
+    "Born in New Zealand — Auckland"
+  ],
   "PER-0003": [
     "eng",
     "Born in England"
@@ -158,6 +162,14 @@
   "PER-0071": [
     "de",
     "Born in Germany"
+  ],
+  "PER-0126": [
+    "ie",
+    "Born in Ireland"
+  ],
+  "PER-0127": [
+    "ie",
+    "Born in Ireland"
   ],
   "REF-025": [
     "us",

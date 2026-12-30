@@ -4,7 +4,7 @@
     "subtitle": "Direct Bloodline Archive · Four Lines to Queensland (1753–2000)",
     "center_person_id": "PER-0006",
     "center_spouse_id": "PER-0007",
-    "direct_bloodline_count": 43,
+    "direct_bloodline_count": 44,
     "place_count": 31,
     "source_count": 151,
     "event_count": 79
@@ -17,6 +17,7 @@
     "4:1": "PER-0050",
     "3:1": "PER-0004",
     "2:1": "PER-0002",
+    "3:2": "PER-0086",
     "1:1": "PER-0008",
     "2:2": "PER-0009",
     "3:4": "PER-0011",
@@ -691,7 +692,7 @@
       "avatar": null,
       "summary": "Wife/partner of PER-0001; recorded with the surname Cassidy at the 1880 birth of Andrew and with Griffith at the 1883 birth of Kathleen and the 1884 birth/death of an infant Edward. Died 21 Jan 1886, registration 1886/C/2640. Her identity, surnames, birth and marriage are the subject of DSP-0001.",
       "notes": "Legacy ID D03W. Birth date left unknown: the 'c. 1831 Limehouse' attribution in the family record and the '~1858?' in the research note conflict, and the census Ellen (b. ~1831) is more likely the mother of PER-0001 (see CLM-0014). 22 Dec 2026 (DEC-0001): infant son Thomas De Courcy (PER-0065), b. 9 Mar 1886 (1886/C/6035), d. 24 May 1886 (1886/C/31) — recorded in the couple's information only, not displayed as a lineage member. The birth postdates Ellen's registered death (21 Jan 1886) by about seven weeks; the birth index names only the father and the death index names the mother as Ellen Griffith (CLM-0249, Possible / UnderReview). 24 Dec 2026 (DEC-0032): Ellen Cassidy handoff — one online tree (Genealogie Online, Hooijmaaijers/van de Ven) names her father as Thomas Cassidy (PER-0086, Possible, no sources cited); birthplace Auckland, New Zealand (Probable); marriage 3 May 1870 Auckland (unproven); death place conflicting (Connemara Station near Longreach vs Winton); birth year still unresolved (1851 displayed; trees say 1852 or 1839). Sources SRC-0222..SRC-0229; see DSP-0016.",
-      "father_id": null,
+      "father_id": "PER-0086",
       "mother_id": null,
       "spouses": [
         {
@@ -7218,6 +7219,50 @@
         "ART-13",
         "ART-17"
       ]
+    },
+    "PER-0086": {
+      "id": "PER-0086",
+      "name": "Thomas Cassidy",
+      "short_name": "Thomas Cassidy",
+      "variants": [
+        "Thomas Cassidy"
+      ],
+      "birth": "",
+      "death": "",
+      "birth_year": null,
+      "death_year": null,
+      "lifespan": "Dates unrecorded",
+      "line": "cassidy",
+      "relation": "Possible father of Ellen Cassidy · George’s great-grandfather (Cassidy line)",
+      "is_descendant": false,
+      "photo": null,
+      "avatar": null,
+      "summary": "Possible father of Ellen Cassidy (PER-0002); named as her father in one online tree (Genealogie Online, Stamboom Hooijmaaijers/van de Ven, S1 = SRC-0222) that cites no sources. Said to have died in Ireland, date unknown (unsourced). Birthplace unknown. Not to be confused with Thomas Cassidy (1802 - c. 1857) of County Meath and Hokianga, New Zealand, who is excluded.",
+      "notes": "Created 24 Dec 2026 (DEC-0032) from the Ellen Cassidy handoff. Confidence Possible only: no record of Ellen's parentage has been seen. The 1886 Queensland death certificate of Ellen may name both parents (not yet obtained). Her mother is unknown and no card was created for her. Birthplace unknown, so no birth-country flag. The same-name Thomas Cassidy (1802 - c. 1857) of County Meath / Hokianga, NZ (WikiTree Cassidy-2066; Geni) is excluded: his listed children do not include an Ellen.",
+      "father_id": null,
+      "mother_id": null,
+      "spouses": [],
+      "children": [
+        "PER-0002"
+      ],
+      "events": [],
+      "claims": [
+        {
+          "id": "CLM-0401",
+          "predicate": "died at",
+          "value": "Ireland, date unknown (unsourced)",
+          "confidence": "Possible",
+          "status": "UnderReview",
+          "note": "Carried from the handoff table; unsourced compiled tree only.",
+          "sources": [
+            "SRC-0222"
+          ]
+        }
+      ],
+      "source_ids": [
+        "SRC-0222"
+      ],
+      "artifact_ids": []
     },
     "PER-0028": {
       "id": "PER-0028",
