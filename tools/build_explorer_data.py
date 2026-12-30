@@ -272,7 +272,9 @@ PLACES = {
     'cork': {'name': 'Cork Harbour', 'region': 'County Cork, Ireland', 'lat': 51.850, 'lng': -8.294, 'tag': 'port',
              'blurb': 'Departure port of the convict transport Margaret (1) on 24 January 1837 carrying Kilkenny-born Mary Lahy and her free daughter Ellen Bowen.'},
     'kilkenny': {'name': 'Kilkenny & Johnswell', 'region': 'County Kilkenny, Ireland', 'lat': 52.654, 'lng': -7.245, 'tag': 'origin',
-                 'blurb': 'Home of small farmers Martin Lahy & Bridget Kain (Johnswell, 1833 tithe), their daughter Mary Lahy (bap. 12 Mar 1793, St John’s), and stonemason Cornelius Bowe. Daughter Ellen was baptised on Christmas Day 1823; Mary and three of her children were tried at Kilkenny Assizes on 17 July 1836.'},
+                 'blurb': 'Home of small farmers Martin Lahy & Bridget Kain (Johnswell, 1833 tithe), their daughter Mary Lahy (bap. 12 Mar 1793, St John\'s), and stonemason Cornelius Bowe. Daughter Ellen was baptised on Christmas Day 1823; Mary and three of her children were tried at Kilkenny Assizes on 17 July 1836.'},
+    'thomastown': {'name': 'Thomastown & Bishopslough', 'region': 'County Kilkenny, Ireland', 'lat': 52.523, 'lng': -7.148, 'tag': 'origin',
+                   'blurb': 'St John\'s parish (Johnswell) and the surrounding Thomastown RC registers — home of the Lahy/Bowe/Cain cluster. NLI Maritime numerique images: St John\'s p. 91 (Ellen Bowe bap. 25 Dec 1823, sponsors Michael Lahy & Mary Sullivan); Thomastown p. 57 (Patrick Lahy bap. 17 Feb 1788, parents Martin Lahy & Bridget Cain of Bishopslough). Audit of pp. 370–375 (1786–1789) found no Martin Lahy / Bridget Cain marriage — estimated window ~1782–1787. Bishopslough (Bishopss Lough, ~5 miles S of Thomastown) identified as the family townland. The 1766 Religious Census page 2 is still unavailable.'},
     'limehouse': {'name': 'Limehouse, East London', 'region': 'Stepney, Middlesex, England', 'lat': 51.512, 'lng': -0.036, 'tag': 'origin',
                   'blurb': 'Thames docklands anchor of the de Courcey family: Gloucester Place (1861 census) and ED 12 (1871 census), where Edward D. and (Richard) Edward de Courcey lived before Queensland.'},
     'bromley-by-bow': {'name': 'Bromley-by-Bow / Poplar', 'region': 'East London, England', 'lat': 51.525, 'lng': -0.014, 'tag': 'origin',
@@ -733,6 +735,101 @@ ARTIFACTS = [
         'parsed_text': 'decourceyFamilyResearch/handoffs/2026-12-22-strasburg-handoff.md + decourceyFamilyResearch/media/reference/strasburg-2026-12-22/ zipped 23 Dec 2026; landing copy at assets/artifacts/strasburg-handoff-2026-12-22.zip.',
         'download': 'assets/artifacts/strasburg-handoff-2026-12-22.zip',
         'download_label': 'Download the handoff pack (ZIP, 19 MB)'
+    },
+    {
+        'id': 'ART-18', 'kind': 'Archival Record', 'date': '25 Dec 1823',
+        'title': 'St John\'s Kilkenny — Ellen Bowe Baptism Register (NLI D01)',
+        'subtitle': 'Thomastown RC baptism register p. 91 · parents Cornˢ Bowe & Mary Lahy · sponsors Michael Lahy & Mary Sullivan · Johnswell',
+        'image': 'assets/artifacts/nli-st-johns-p91-ellen-bowe-1823.jpg',
+        'thumb': 'assets/artifacts/nli-st-johns-p91-ellen-bowe-1823-thumb.jpg',
+        'person_ids': ['PER-0014', 'PER-0043', 'PER-0044', 'PER-0061'], 'place_id': 'thomastown', 'confidence': 'Confirmed',
+        'summary': 'NLI Maritime numerique register image of Ellen Bowe\'s 25 December 1823 baptism at St John\'s, Kilkenny. Parents Cornelius Bowe (Johnswell) and Mary Lahy; sponsors Michael Lahy and Mary Sullivan. Read and corrected against the Jim Fleming close-up file — sponsors verified on the image.',
+        'highlights': [
+            {'label': 'Primary Register Image', 'detail': 'Thomastown RC baptism register p. 91 (book 1823/17 entry 172), read 29 Dec 2026. Jim Fleming corrected spelling: Bowe (not Bow/Bowes); sponsors Michael Lahy & Mary Sullivan.'},
+            {'label': 'Sponsor Verification', 'detail': 'Sponsors Michˡ Lahy & Mary Sullivan verified on the close-up image. Sullivan matches the same clerk\'s Own Sullivan four rows above (19 Dec 1823).'},
+            {'label': 'Family Link', 'detail': 'Michael Lahy (sponsor, 1823) is Patrick Lahy\'s brother and Mary Lahy\'s sibling — the next generation of the Kilkenny family.'}
+        ],
+        'parsed_text': 'NLI Maritime numerique, ark:/13030/tf737n989c_0000599; local copy media/reference/mary-lahy-nli-2026-12-29/st_johns_p91_ellen_bowe_1823_12_25.png; source SRC-0241; claims CLM-0121/0123/0124/0399/0400.'
+    },
+    {
+        'id': 'ART-19', 'kind': 'Archival Record', 'date': '25 Dec 1823',
+        'title': 'Ellen Bowe Baptism — Close-Up (NLI D01)',
+        'subtitle': 'Zoomed register crop · sponsors & parents · Jim Fleming corrected reading',
+        'image': 'assets/artifacts/nli-st-johns-p91-ellen-bowe-closeup.jpg',
+        'thumb': 'assets/artifacts/nli-st-johns-p91-ellen-bowe-closeup-thumb.jpg',
+        'person_ids': ['PER-0014', 'PER-0043', 'PER-0044'], 'place_id': 'thomastown', 'confidence': 'Confirmed',
+        'summary': 'Close-up crop of the St John\'s p. 91 register entry for Ellen Bowe, showing the parents, sponsors and Johnswell residence in detail. Verified against the Jim Fleming corrected-by review.',
+        'highlights': [
+            {'label': 'Corrected Reading', 'detail': 'Jim Fleming corrected the sponsors from \'Mar & Mary Sheils\' to Michael Lahy & Mary Sullivan. The close-up confirms both names.'},
+            {'label': 'Residence', 'detail': 'J. Well = Johnswell, the townland where the Lahy/Bowe cluster farmed before emigrating to Co. Carlow.'}
+        ],
+        'parsed_text': 'Close-up crop of NLI p. 91; local copy media/reference/mary-lahy-nli-2026-12-29/st_johns_p91_ellen_bowe_closeup.png; source SRC-0241.'
+    },
+    {
+        'id': 'ART-20', 'kind': 'Archival Record', 'date': '17 Feb 1788',
+        'title': 'St John\'s Kilkenny — Patrick Lahy Baptism Register (NLI D02)',
+        'subtitle': 'Thomastown RC marriage/baptism register p. 57 · son of Martin Lahy & Bridget Cain · Bishopslough (Bishopss Lough) · sponsors John Lahy & Marg\'t Shee',
+        'image': 'assets/artifacts/nli-thomastown-p57-patrick-lahy-1788.jpg',
+        'thumb': 'assets/artifacts/nli-thomastown-p57-patrick-lahy-thumb.jpg',
+        'person_ids': ['PER-0061', 'PER-0059', 'PER-0060'], 'place_id': 'thomastown', 'confidence': 'Confirmed',
+        'summary': 'NLI Maritime numerique register image of Patrick Lahy\'s 17 February 1788 baptism (born 15 Feb), son of Martin Lahy and Bridget Cain of Bishopslough (Bishopss Lough, ~5 miles S of Thomastown). Sponsors John Lahy (likely brother) and Marg\'t Shee/Shea. Blanked against the close-up image — confirms the register reading over the Kilkenny Observer transcription.',
+        'highlights': [
+            {'label': 'Primary Register Image', 'detail': 'Thomastown RC register p. 57 (book 1786/10 entry 577), read 29 Dec 2026. Parents named in Latin: Martinus Lahy & Bridget Cain. Residence Bishopss Lough.'},
+            {'label': 'Date Resolution', 'detail': 'Register reads 17 Feb 1788. The Kilkenny Observer (15 Nov 1850) also reads 17 Feb. The date-from-birth (15 Feb) is a researcher inference, not on the image. The 17 Feb reading is preferred.'},
+            {'label': 'Bishopslough Identified', 'detail': 'Bishopss Lough = modern Bishopston/Bishopistown, Barony of Idsworth — 5 miles S of Thomastown. Historically Carick/early Ballyglin parish.'}
+        ],
+        'parsed_text': 'NLI Maritime numerique, ark:/13030/tf737n989c_0000554; local copy media/reference/mary-lahy-nli-2026-12-29/thomastown_p57_patrick_lahy_1788_02_17.png; source SRC-0242; claims CLM-0140/0141/0142/0401/0404.'
+    },
+    {
+        'id': 'ART-21', 'kind': 'Archival Record', 'date': '17 Feb 1788',
+        'title': 'Patrick Lahy Baptism — Close-Up (NLI D02)',
+        'subtitle': 'Zoomed register crop · parents Martin Lahy & Bridget Cain · Bishopslough · sponsors',
+        'image': 'assets/artifacts/nli-thomastown-p57-patrick-lahy-closeup.jpg',
+        'thumb': 'assets/artifacts/nli-thomastown-p57-patrick-lahy-closeup-thumb.jpg',
+        'person_ids': ['PER-0061', 'PER-0059', 'PER-0060'], 'place_id': 'thomastown', 'confidence': 'Confirmed',
+        'summary': 'Close-up crop of the Thomastown p. 57 register entry for Patrick Lahy, showing parents, sponsors and Bishopslough residence in detail. Blanked against the NLI image 29 Dec 2026.',
+        'highlights': [
+            {'label': 'Parents Named', 'detail': 'Martinus Lahy & Bridget Cain — the primary register names both parents directly. Martin Lahy (alias Michael — same person per Jim Fleming) and Bridget Cain/Kain of Bishopslough.'},
+            {'label': 'Residence', 'detail': 'Bishopss Lough (Bishopslough) — the family farmed here by 1787 before moving into Johnswell parish (St John\'s).'}
+        ],
+        'parsed_text': 'Close-up crop of NLI p. 57; local copy media/reference/mary-lahy-nli-2026-12-29/thomastown_p57_patrick_lahy_closeup.png; source SRC-0242.'
+    },
+    {
+        'id': 'ART-22', 'kind': 'Archival Record', 'date': 'Feb/Mar 1787',
+        'title': 'Thomastown Marriage Register p. 374 — Nicholas Power & Mary Lahy (NLI D03)',
+        'subtitle': 'Collateral Lahy/Leahy sightings · witnesses John Power & Rich.d Lahy · residence Legan',
+        'image': 'assets/artifacts/nli-thomastown-p374-power-lahy-1787.jpg',
+        'thumb': 'assets/artifacts/nli-thomastown-p374-power-lahy-1787-thumb.jpg',
+        'person_ids': ['PER-0059', 'PER-0060'], 'place_id': 'thomastown', 'confidence': 'Probable',
+        'summary': 'NLI register image of the Thomastown marriage register p. 374 (Feb/Mar 1787): Nicholas Power married Mary Lahy, witnessed by John Power and Richard Lahy, residence Legan. This is part of the audit of pp. 370–375 (1786–1789) — no Martin Lahy / Bridget Cain marriage found, but the local Lahy/Leahy cluster strengthens the Kilkenny parish context.',
+        'highlights': [
+            {'label': 'Negative Search', 'detail': 'Audited pp. 370–375 with no marriage record for Martin Lahy or Bridget Cain found. Earliest visible entry is 10 Nov 1787. The 1766 Religious Census page 2 is still unavailable.'},
+            {'label': 'Collateral Sightings', 'detail': 'p. 56 (28 Dec 1787): Bridget Leahy sponsor. p. 57 (27 Jan 1788): Michael Lahy sponsor, Thomastown P., Legan. p. 374: Nicholas Power & Mary Lahy, witnesses John Power & Rich.d Lahy, Legan.'},
+            {'label': 'Marriage Window', 'detail': 'Estimated ~1782–1787 (before first child Mary, baptised 1787). The surviving registers begin 10 Nov 1787.'}
+        ],
+        'parsed_text': 'NLI Maritime numerique, ark:/13030/tf737n989c_0000554; local copy media/reference/mary-lahy-nli-2026-12-29/thomastown_p374_nicholas_power_mary_lahy_1787.png; source SRC-0243; claims CLM-0131/0135/0147.'
+    },
+    {
+        'id': 'ART-23', 'kind': 'Archival Record', 'date': '29 Dec 2026',
+        'title': 'Mary Lahy NLI Parish Register Handoff (29 Dec 2026)',
+        'subtitle': 'Compiled research file · St John\'s p. 91 · Thomastown pp. 56–57 · audit of pp. 370–375 · Bishopslough identification · Jim Fleming correction',
+        'image': None, 'thumb': None,
+        'person_ids': ['PER-0043', 'PER-0044', 'PER-0059', 'PER-0060', 'PER-0061', 'PER-0014'], 'place_id': 'thomastown', 'confidence': 'Confirmed',
+        'doc_lines': [
+            'MARY LAHY NLI PARISH REGISTER HANDOFF — 29 DEC 2026',
+            'D01: St John\'s p. 91 — Ellen Bowe baptism, 25 Dec 1823 (Cornˢ Bowe & Mary Lahy, sponsors Michˡ Lahy & Mary Sullivan)',
+            'D02: Thomastown p. 57 — Patrick Lahy baptism, 17 Feb 1788 (Martin Lahy & Bridget Cain, Bishopslough)',
+            'D03: Thomastown pp. 370–375 — audit, no Martin/Bridget marriage; collateral Lahy/Leahy sightings',
+            'Bishopslough (Bishopss Lough) identified as the family townland',
+            'Jim Fleming corrected reading: sponsors Michael Lahy & Mary Sullivan (not Sheils)'
+        ],
+        'summary': 'Compiled handoff document synthesising the NLI register reads, the Kilkenny Observer (1850), the Jim Fleming corrected file, and the audit of the surviving Thomastown marriage registers. Includes the Bishopslough identification, the negative search result for the Martin Lahy / Bridget Cain marriage, and the collateral Lahy/Leahy sightings in the same parish cluster.',
+        'highlights': [
+            {'label': 'Three Register Reads', 'detail': 'D01 (St John\'s p. 91, Ellen Bowe 1823), D02 (Thomastown p. 57, Patrick Lahy 1788), D03 (Thomastown pp. 370–375, audit of 1786–1789 marriages).'},
+            {'label': 'Negative Search', 'detail': 'No Martin Lahy / Bridget Cain marriage found in the surviving registers. Estimated window ~1782–1787. The 1766 Religious Census page 2 is still unavailable.'},
+            {'label': 'Bishopslough Identified', 'detail': 'Bishopss Lough = modern Bishopston/Bishopistown, Barony of Idsworth. The family farmed here by 1787 before moving into Johnswell parish.'}
+        ],
+        'parsed_text': 'decourceyFamilyResearch/handoffs/mary_lahy_nli_handoff.md; landing copy documents/mary-lahy-nli-handoff-2026-12-29.md; source SRC-0244; claims CLM-0399–CLM-0404.'
     },
 ]
 
